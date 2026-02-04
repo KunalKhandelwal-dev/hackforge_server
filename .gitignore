@@ -1,0 +1,15 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# Build artifacts (optional)
+dist/
+build/
+
+service-account.json
+uploads/
